@@ -1,6 +1,18 @@
 # Flash Dictionary
 
+![Flash Dictionary Banner](screenshots/banner.png)
+
 A Firefox add-on for quick dictionary lookups. Highlight 1–3 words on any page and click the floating button to look them up.
+
+## Screenshots
+
+| Instant Lookup | Multiple Dictionaries |
+| :---: | :---: |
+| ![Instant Lookup](screenshots/screenshot-1.png) | ![Multiple Dictionaries](screenshots/screenshot-2.png) |
+
+| Floating Button & Context Menu | Clean Controls & History |
+| :---: | :---: |
+| ![Floating Button and Context Menu](screenshots/screenshot-3.png) | ![Clean Controls and History](screenshots/screenshot-4.png) |
 
 ## Features
 
